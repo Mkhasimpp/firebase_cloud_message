@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "1047189539062",
+    "project_id": "fir-cloud-message-9068b",
+    "storage_bucket": "fir-cloud-message-9068b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1047189539062:android:b58ff7ab2a3333b55f84d7",
+        "android_client_info": {
+          "package_name": "com.example.firebase_cloud_massage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvz32j6oiQ8I7LWUjSSJhnCm6PQv0SRCA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1047189539062:android:4ba2c8dec6abd8bc5f84d7",
+        "android_client_info": {
+          "package_name": "com.example.firebase_cloud_message"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvz32j6oiQ8I7LWUjSSJhnCm6PQv0SRCA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1047189539062:android:6555a0a4fb94b00d5f84d7",
+        "android_client_info": {
+          "package_name": "com.example.firebase_push_notification_eg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvz32j6oiQ8I7LWUjSSJhnCm6PQv0SRCA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
